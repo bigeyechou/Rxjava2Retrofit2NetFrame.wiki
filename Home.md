@@ -1,4 +1,5 @@
 ![](http://upload-images.jianshu.io/upload_images/1427878-a5e34c6fd21fbdec.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 ##前言：
 > 近些年很火的Retrofit+RxJava+OkHttp网络请求框架，功能强大，结构合理，使用简单方便。后面还会给大家发自己整理过的Retrofit和RxJava、RxAndroid和RxBus。希望大家点一下关注，让我这个懒癌患者有动力继续写下去！
 本篇分三个部分：基础篇、封装篇和自己项目使用篇，项目是自己公司的APP提取的，文章偏长可以分三部分一点点看，当初看了很多优秀的文章然后自己在整理写在印象笔记中。
